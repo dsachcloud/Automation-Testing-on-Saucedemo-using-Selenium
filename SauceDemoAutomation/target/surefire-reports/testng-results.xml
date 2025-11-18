@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-11T14:02:15 IST" name="SauceDemoSuite" finished-at="2025-11-11T14:03:08 IST" duration-ms="53500">
+    <groups>
+    </groups>
+    <test started-at="2025-11-11T14:02:15 IST" name="SauceDemoTests" finished-at="2025-11-11T14:03:08 IST" duration-ms="53500">
+      <class name="tests.SauceDemoTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:15 IST" name="setUp" finished-at="2025-11-11T14:02:22 IST" duration-ms="7326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoginTest()[pri:1, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:22 IST" name="invalidLoginTest" finished-at="2025-11-11T14:02:27 IST" duration-ms="4413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:27 IST" name="tearDown" finished-at="2025-11-11T14:02:28 IST" duration-ms="1270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:28 IST" name="setUp" finished-at="2025-11-11T14:02:31 IST" duration-ms="2779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginTest()[pri:2, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:31 IST" name="validLoginTest" finished-at="2025-11-11T14:02:36 IST" duration-ms="5227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:36 IST" name="tearDown" finished-at="2025-11-11T14:02:37 IST" duration-ms="1242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:37 IST" name="setUp" finished-at="2025-11-11T14:02:42 IST" duration-ms="4640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addToCartTest()[pri:3, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:42 IST" name="addToCartTest" finished-at="2025-11-11T14:02:48 IST" duration-ms="6513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:48 IST" name="tearDown" finished-at="2025-11-11T14:02:50 IST" duration-ms="1241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:50 IST" name="setUp" finished-at="2025-11-11T14:02:54 IST" duration-ms="4378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="checkoutTest()[pri:4, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:02:54 IST" name="checkoutTest" finished-at="2025-11-11T14:03:07 IST" duration-ms="13193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@14dd9eb7]" started-at="2025-11-11T14:03:07 IST" name="tearDown" finished-at="2025-11-11T14:03:08 IST" duration-ms="1241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SauceDemoTest -->
+    </test> <!-- SauceDemoTests -->
+  </suite> <!-- SauceDemoSuite -->
+</testng-results>
